@@ -4,9 +4,9 @@ An exploratory data analysis (EDA) project using Python to investigate stroke-re
 # Data Pre-Processing
 
 # Step 1: Import required libraries
-import pandas as pd
-import numpy as np
-import matplotlib.pyplot as plt
+import pandas as pd  
+import numpy as np  
+import matplotlib.pyplot as plt  
 import seaborn as sns
 
 # Step 2: Load the Excel dataset

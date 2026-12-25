@@ -10,52 +10,52 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 
 # Step 2: Load the Excel dataset
-df = pd.read_excel(r"C:\Users\Lakshmi priya\Desktop\stroke_dataset.csv.xlsx")
+df = pd.read_excel(r"C:\Users\Lakshmi priya\Desktop\stroke_dataset.csv.xlsx")  
 df
 
 # Step 3: Display the first 5 rows
-print("FIRST 5 ROWS OF THE DATASET")
+print("FIRST 5 ROWS OF THE DATASET")  
 print(df.head())
 
 # Step 4: Display the last 5 rows
-print("\nLAST 5 ROWS OF THE DATASET")
+print("\nLAST 5 ROWS OF THE DATASET")  
 print(df.tail())
 
 # Step 5: Display dataset dimensions
-print("\nDATASET DIMENSIONS")
-print("Number of Rows:", df.shape[0])
+print("\nDATASET DIMENSIONS")  
+print("Number of Rows:", df.shape[0])  
 print("Number of Columns:", df.shape[1])
 
 # Step 6: Display column names
-print("\nCOLUMN NAMES")
+print("\nCOLUMN NAMES")  
 print(df.columns.tolist())
 
 # Step 7: Display dataset information
-print("\nDATASET INFORMATION")
+print("\nDATASET INFORMATION")  
 df.info()
 
 # Step 8: Generate descriptive statistics
-print("\nDESCRIPTIVE STATISTICS")
+print("\nDESCRIPTIVE STATISTICS")  
 print(df.describe())
 
 # Step 9: Generate descriptive statistics for all columns
-print("\nDESCRIPTIVE STATISTICS (INCLUDING CATEGORICAL FEATURES)")
+print("\nDESCRIPTIVE STATISTICS (INCLUDING CATEGORICAL FEATURES)")  
 print(df.describe(include="all"))
 
 # Step 10: Check duplicate records
-print("\nNUMBER OF DUPLICATE ROWS")
+print("\nNUMBER OF DUPLICATE ROWS")  
 print(df.duplicated().sum())
 
 # Step 11: Check unique values in each column
-print("\nUNIQUE VALUES IN EACH COLUMN")
+print("\nUNIQUE VALUES IN EACH COLUMN")  
 print(df.nunique())
 
 # Step 12: Check missing values
-print("\nMISSING VALUES IN EACH COLUMN")
+print("\nMISSING VALUES IN EACH COLUMN")  
 print(df.isnull().sum())
 
 # Step 13: Display data types of each column
-print("\nDATA TYPES")
+print("\nDATA TYPES")  
 print(df.dtypes)
 
 # Step 14: Correcting data types
@@ -71,12 +71,12 @@ binary_columns = [
     'thyroid_problem',
     'liver_condition',
     'kidney_disease'
-]
+]  
 
 for col in binary_columns:
-    df[col] = df[col].astype('Int64')
+    df[col] = df[col].astype('Int64')  
 
-print("\nDATA TYPES")
+print("\nDATA TYPES")  
 print(df.dtypes)
 
 # Step 15: Fill missing values
@@ -84,7 +84,7 @@ print(df.dtypes)
 # Fill missing numerical values using median
 numerical_columns = df.select_dtypes(
     include=['int64', 'Int64', 'float64']
-).columns
+).columns  
 
 for col in numerical_columns:
     if df[col].isnull().sum() > 0:
